@@ -19,7 +19,7 @@ AryanChand753@github ~ $ neofetch
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⡿⠀⣿⣷⢸⣿⡄⠀⠀⢣        ---------------------
 ⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⣾⣿⡇⠀⣿⣿⠘⣿⣧⠀⡆⠸         Name: Aryan Chand
 ⠀⠀⠀⠀⠀⠀⠀⠀⣾⠀⠀⠀⢸⣿⣿⡇⢸⣿⣿⠀⣿⡿⠀⠠⠐⠇⠀      Location: United States
-⠀⠀⠀⠀⠀⠀⠀⠀⠋⠀⣈⠀⠤⠬⣉⠁⠻⣿⣿⣤⣯⠀⡵⢿⣿⣷⠀⠀⠀   Uptime: 21 Years, 2 Months
+⠀⠀⠀⠀⠀⠀⠀⠀⠋⠀⣈⠀⠤⠬⣉⠁⠻⣿⣿⣤⣯⠀⡵⢿⣿⣷⠀⠀⠀   Uptime: 21 Years
 ⠀⠀⠀⠀⠀⠀⠀⠀⡗⠀⣥⣶⡿⢷⣦⡘⣷⣿⣿⣿⠋⣾⣶⣾⡿⠃⠀⠀⠀   Major: B.S. Computer Engineering
 ⠠⡀⠀⡀⠀⠀⠀⣤⣷⣧⣿⣿⣧⣤⣿⣿⣾⣿⣿⡏⢸⣯⣉⠍⠀⠀⠀⠀⠀  Specialization: Embedded Systems
 ⠀⠁⣁⡤⠁⠀⢢⣿⣿⣟⠻⠿⠿⠿⠟⣩⣿⣿⣿⣧⠘⣿⣶⣶⠇⠀⠀⠀⠀  Interests: Aerospace, Motorsports
